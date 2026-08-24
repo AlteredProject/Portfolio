@@ -1,0 +1,17 @@
+[[main]]
+  none = "none"
+
+[[main]]
+name = "About"
+pageRef = "about"
+identifier = "Abxs9aqxiF"
+weight = 1
+
+[[main]]
+name = "Posts"
+pageRef = "posts"
+identifier = "Abxs9aqxiG"
+weight = 2
+
+ [[footer]]
+   none = "none"
