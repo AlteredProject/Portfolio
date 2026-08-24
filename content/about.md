@@ -5,4 +5,4 @@ weight: 1
 
 ## Hvem er jeg?
 
-Jeg er en sej person
+Jeg er en {{< age >}} årig programmør fra Danmark.

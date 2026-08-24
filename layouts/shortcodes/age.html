@@ -1,0 +1,10 @@
+{{ $birth := time "2004-04-10" }}
+{{ $age := sub now.Year $birth.Year }}
+
+{{ if lt now.Month $birth.Month }}
+  {{ $age = sub $age 1 }}
+{{ else if and (eq now.Month $birth.Month) (lt now.Day $birth.Day) }}
+  {{ $age = sub $age 1 }}
+{{ end }}
+
+{{ $age }}

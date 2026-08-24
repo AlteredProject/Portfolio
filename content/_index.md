@@ -2,4 +2,4 @@
 title: Frontpage
 ---
 
-Velkommen til Jakobs portfolio
+Velkommen til min portfolio
